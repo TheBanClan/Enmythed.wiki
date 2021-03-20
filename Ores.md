@@ -2,7 +2,7 @@ This page shows all the ores in Enmythed!
 
 # Navigation
 
-* [Azurite](https://github.com/TheBanClan/Enymthed/wiki/Ores#Azurite)
+* [Azurite](https://github.com/TheBanClan/Enmythed/wiki/Ores#Azurite)
 * [Cinnabar](https://github.com/TheBanClan/Enmythed/wiki/Ores#Cinnabar)
 * [Uranium](https://github.com/TheBanClan/Enmythed/wiki/Ores#Uranium)
 
