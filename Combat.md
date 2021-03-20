@@ -12,7 +12,11 @@ This is where all the weapons of Enmythed are shown.
 
 ## Navigation
 
+* [Flaming Sword](https://github.com/TheBanClan/Enmythed/wiki/Combat#Flaming Sword)
 
+### Flaming Sword
+
+The Flaming sword is a brand new sword that sets entities on fire whenever they are hit with it. It has an attack speed of 1.4 and deals 6 attack damage per hit. 
 
 # Armor
 
