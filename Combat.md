@@ -29,7 +29,7 @@ This is where all the armor of Enmythed is shown.
 
 ## Navigation
 
-* [Pufferfish Hat](htts://github.com/TheBanClan/Enmythed/wiki/Combat#pufferfish-hat)
+* [Pufferfish Hat](https://github.com/TheBanClan/Enmythed/wiki/Combat#pufferfish-hat)
 
 ### Pufferfish Hat
 
