@@ -19,3 +19,4 @@ This ingot can be obtained when smelting Cinnabar ores. Can be used to craft a C
 ## Uranium
 
 This ingot can be obtained when smelting Uranium ores and can be used to craft an Uranium Block.
+![](https://i.imgur.com/vGfUv6W.png)
