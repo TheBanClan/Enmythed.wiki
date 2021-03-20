@@ -1,7 +1,7 @@
 This page lists each of the mobs in Enmythed and gives basic information on each.
 
 # Navigation
-
+[Mudmite (1.0.0)](https://github.com/TheBanClan/Enmythed/wiki/Mobs#mudmite)
 
 ## Mudmite
 
