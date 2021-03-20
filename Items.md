@@ -32,11 +32,13 @@ This ingot can be obtained when smelting Uranium ores and can be used to craft a
 ## Fang
 
 The Fang is an uncommon item that drops from killing wolves. It has a 30% chance of dropping from them.
+
 ![](https://i.imgur.com/e28Ccq3.png)
 
 ## Fur Hide
 
 Fur hide is a common drop from wolves. Will be used to craft new armor set.
+
 ![](https://i.imgur.com/uQ7mm64.png)
 
 ## Wither Bone
@@ -46,6 +48,7 @@ The Wither Bone is an item that has a 1% chance of dropping from wither skeleton
 ## Prismarine Stick
 
 The Prismarine Stick is a new variant of a normal stick which can be used to craft the Guardian Dagger.
+
 ![](https://i.imgur.com/7Qev0k3.png)
 
 ## Ink and Feather
@@ -55,6 +58,7 @@ The Ink and Feather is a simple item that has no use other than looking fancy.
 ## Empty Charm
 
 The Empty Charm serves as the base for crafting all of the other charms. It is also fire resistant.
+
 ![](https://i.imgur.com/7GuB5yg.png)
 
 ## Mudball
