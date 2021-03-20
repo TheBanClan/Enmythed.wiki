@@ -11,5 +11,5 @@ The mudmite is mostly passive, however, when it is attacked, it will become host
 
 ## Duck
 
-A peaceful creature that can be found roaming in the forests and rivers of your world. This creature has 2 hearts of health and, upon death, it will drop anywhere between 1 to 3 feathers, 1 to 2 Raw Duck, and 3 XP. It can be bred using any seed variant, and will follow you if you are holding the seed in your main hand. Spawns in forest, flower forest, birch forest, jungle, giant tree taiga, wooded badlands, and river biomes.
+A peaceful creature that can be found roaming in the forests and rivers of your world. This creature has 2 hearts of health and, upon death, it will drop anywhere between 1 to 3 feathers, 1 to 2 Raw Duck, and 3 XP. It can be bred using any seed variant, and will follow you if you are holding the seed in your main hand. Every five minutes (at least), the duck will drop an egg similar to a duck, which can be used as a projectile and has a 33% chance of spawning in a duck. Spawns in forest, flower forest, birch forest, jungle, giant tree taiga, wooded badlands, and river biomes.
 ![](https://i.imgur.com/eNcfaJl.png)
