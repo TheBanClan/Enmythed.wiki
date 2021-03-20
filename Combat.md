@@ -12,7 +12,7 @@ This is where all the weapons of Enmythed are shown.
 
 ## Navigation
 
-* [Flaming Sword](https://github.com/TheBanClan/Enmythed/wiki/Combat#FlamingSword)
+* [Flaming Sword](https://github.com/TheBanClan/Enmythed/wiki/Combat#flaming-sword)
 
 ### Flaming Sword
 
